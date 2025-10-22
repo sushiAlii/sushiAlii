@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Ali Asgar L. Laut</h1>
-<h3 align="center">A passionate freelance software engineer</h3>
+<h3 align="center">A passionate software engineer</h3>
 
 - 🔭 I’m currently working on [axiefy](https://axiefy.vercel.app/)
 
-- 🌱 I’m currently learning **solidity and react**
+- 🌱 I’m currently learning **Golang**
 
-- 👨‍💻 All of my projects are available at [my portfolio](https://www.aliasgarlaut.dev/)
+- 👨‍💻 All of my projects are available at [[my portfolio](https://www.aliasgarlaut.dev/)](https://aliasgarlaut.com/)
 
 - 💬 Ask me about **vue, nuxt, react, solidity, and supabase**
 
