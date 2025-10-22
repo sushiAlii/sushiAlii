@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **Golang**
 
-- 👨‍💻 All of my projects are available at [[my portfolio](https://www.aliasgarlaut.dev/)](https://aliasgarlaut.com/)
+- 👨‍💻 All of my projects are available at [my portfolio](https://aliasgarlaut.com/)
 
 - 💬 Ask me about **vue, nuxt, react, solidity, and supabase**
 
