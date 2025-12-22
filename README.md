@@ -1,13 +1,13 @@
 <h1 align="center">Hi 👋, I'm Ali Asgar L. Laut</h1>
 <h3 align="center">A passionate software engineer</h3>
 
-- 🔭 I’m currently working on [axiefy](https://axiefy.vercel.app/)
+- 🔭 I’m currently looking for a new job (plz take me in)
 
 - 🌱 I’m currently learning **Golang**
 
 - 👨‍💻 All of my projects are available at [my portfolio](https://aliasgarlaut.com/)
 
-- 💬 Ask me about **vue, nuxt, react, solidity, and supabase**
+- 💬 Ask me about **React, Vue, PostgreSQL, Express**
 
 - 📫 How to reach me **aliasgar.laut@gmail.com**
 
