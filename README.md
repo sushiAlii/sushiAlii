@@ -1,23 +1,90 @@
-<h1 align="center">Hi 👋, I'm Ali Asgar L. Laut</h1>
-<h3 align="center">A passionate software engineer</h3>
+<div align="center">
 
-- 🔭 I’m currently looking for a new job (plz take me in)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Ali Asgar Laut — sushi, full-stack engineer" width="100%">
+</picture>
 
-- 🌱 I’m currently learning **Golang**
+[![Portfolio](https://img.shields.io/badge/Portfolio-aliasgarlaut.com-f0925a?style=for-the-badge)](https://aliasgarlaut.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sushi--ali-2e2b25?style=for-the-badge&logo=linkedin&logoColor=f9f4ed)](https://www.linkedin.com/in/sushi-ali/)
+[![X](https://img.shields.io/badge/X-@AliiiLucmanLaut-2e2b25?style=for-the-badge&logo=x&logoColor=f9f4ed)](https://x.com/AliiiLucmanLaut)
+[![Email](https://img.shields.io/badge/Email-say%20hi-8fa073?style=for-the-badge&logo=gmail&logoColor=f9f4ed)](mailto:aliasgar.laut@gmail.com)
 
-- 👨‍💻 All of my projects are available at [my portfolio](https://aliasgarlaut.com/)
+</div>
 
-- 💬 Ask me about **React, Vue, PostgreSQL, Express**
+## 01 · The chef
 
-- 📫 How to reach me **aliasgar.laut@gmail.com**
+I'm a full-stack developer who likes the whole plate — the API, the schema, the interaction, the pixel.
+Right now that means experimental R&D work for **HCL Software** by day, and keeping **Torogan** running by night.
 
+**Side dishes:** coding · coffee · swimming · badminton · Valorant · music
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.gnu.org/software/bash/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nuxtjs.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/nuxtjs/nuxtjs-icon.svg" alt="nuxtjs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://vuetifyjs.com/en/" target="_blank"> <img src="https://bestofjs.org/logos/vuetify.svg" alt="vuetify" width="40" height="40"/> </a> </p>
+## 02 · Where I've cooked
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sushialii&show_icons=true&locale=en&layout=compact" alt="sushialii" /></p>
+| Role | Kitchen | When |
+|---|---|---|
+| Senior Software Engineer | [HCL Software](https://www.hcl-software.com/) | Jan 2025 — now |
+| Full Stack Developer | Alt Research Ltd. | Jan 2025 — Nov 2025 |
+| Frontend Engineer | Bally's Interactive | Jul 2024 — Jan 2025 |
+| Full Stack Developer | Rakuten Travel Xchange | Dec 2021 — Jul 2024 |
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sushialii&show_icons=true&locale=en" alt="sushialii" /></p>
+## 03 · What's cooking
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sushialii&" alt="sushialii" /></p>
+### 🍣 [Torogan](https://www.torogan.com) · actively maintained
 
+A rental-listing platform for the Philippines. Browse verified rentals and talk to landlords directly — no middlemen, no finder's fees. I design, build and run the whole thing.
+
+`Next.js` `Go` `Gin` `PostgreSQL` `AWS` · [Visit torogan.com ↗](https://www.torogan.com) · [Source](https://github.com/sushiAlii/torogan-fe)
+
+### Also on the belt
+
+| Dish | What it is | Stack |
+|---|---|---|
+| [sushi-commit-js](https://github.com/sushiAlii/sushi-commit-js) | AI-written conventional commits from your git diff | TypeScript, Bun |
+| [Sushi Paddock](https://sushi-paddock.aliasgarlaut.com/) | F1 news, standings and schedule tracker | React, TypeScript, Vite |
+| [Salsila](https://github.com/sushiAlii/salsila-backend) | Build and connect genealogical trees — backend live, frontend pending | Go, PostgreSQL |
+| [JHL Interiors](https://jhl-interiors.vercel.app/) | Homepage website for an interiors studio | Next.js, TypeScript |
+| [Axiefy](https://axiefy.vercel.app/) | Hackathon build tracking Axie Infinity scholar earnings | Nuxt, Supabase |
+| [Blackscoop IMS](https://www.blackscoopalssaguiaran.com/) | Inventory management for the Saguiaran branch | Vue, Supabase |
+| [Wave Portal](https://sushi-wave.vercel.app/) | A wave smart contract on Rinkeby | Solidity, ethers.js |
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/belt-dark.svg">
+  <img src="assets/belt-light.svg" alt="" width="100%">
+</picture>
+
+## The pantry
+
+<p>
+  <img src="https://skillicons.dev/icons?i=go,rust,ts,react,nextjs,vue,nuxt,postgres,aws,bun,solidity,figma&perline=12" alt="Go, Rust, TypeScript, React, Next.js, Vue, Nuxt, PostgreSQL, AWS, Bun, Solidity, Figma">
+</p>
+
+## Kitchen stats
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=sushiAlii&show_icons=true&hide_border=true&border_radius=22&bg_color=231f1d&title_color=f6a06b&text_color=f9f4ed&icon_color=f0925a&ring_color=f0925a">
+    <img src="https://github-readme-stats.vercel.app/api?username=sushiAlii&show_icons=true&hide_border=true&border_radius=22&bg_color=fbf6ee&title_color=8c491a&text_color=201e1d&icon_color=f0925a&ring_color=f0925a" alt="GitHub stats" height="165">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sushiAlii&layout=compact&hide_border=true&border_radius=22&bg_color=231f1d&title_color=f6a06b&text_color=f9f4ed">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sushiAlii&layout=compact&hide_border=true&border_radius=22&bg_color=fbf6ee&title_color=8c491a&text_color=201e1d" alt="Top languages" height="165">
+  </picture>
+</p>
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=sushiAlii&hide_border=true&border_radius=22&background=231f1d&ring=f0925a&fire=f0925a&currStreakNum=f9f4ed&sideNums=f9f4ed&currStreakLabel=f6a06b&sideLabels=f6a06b&dates=b8afa3">
+    <img src="https://streak-stats.demolab.com/?user=sushiAlii&hide_border=true&border_radius=22&background=fbf6ee&ring=f0925a&fire=f0925a&currStreakNum=201e1d&sideNums=201e1d&currStreakLabel=8c491a&sideLabels=8c491a&dates=5c5651" alt="GitHub streak">
+  </picture>
+</p>
+
+<div align="center">
+
+### The counter's always open
+
+Got something you want built, or just want to talk shop? Pull up a stool — I answer every message.
+
+<sub>Built with too much coffee & a little soy sauce</sub>
+
+</div>
