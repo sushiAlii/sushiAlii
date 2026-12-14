@@ -24,9 +24,9 @@ Right now that means experimental R&D work for **HCL Software** by day, and keep
 | Role | Kitchen | When |
 |---|---|---|
 | Senior Software Engineer | [HCL Software](https://www.hcl-software.com/) | Jan 2025 — now |
-| Full Stack Developer | Alt Research Ltd. | Jan 2025 — Nov 2025 |
-| Frontend Engineer | Bally's Interactive | Jul 2024 — Jan 2025 |
-| Full Stack Developer | Rakuten Travel Xchange | Dec 2021 — Jul 2024 |
+| Full Stack Developer | [Alt Research Ltd](https://altresear.ch/). | Jan 2025 — Nov 2025 |
+| Frontend Engineer | [Bally's Interactive](https://www.ballys.com/) | Jul 2024 — Jan 2025 |
+| Full Stack Developer | [Rakuten Travel Xchange](https://solutions.travel.rakuten.com/) | Dec 2021 — Jul 2024 |
 
 ## 03 · What's cooking
 
